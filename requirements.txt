@@ -1,0 +1,23 @@
+# Web + data
+Flask
+numpy
+pandas
+matplotlib
+scikit-learn
+requests
+
+# Testing & notebooks
+pytest
+jupyter
+
+# HF + logging
+transformers
+datasets
+loguru
+
+# Now the missing pieces…
+torch                # core PyTorch
+jinja2               # chat‐template rendering
+tqdm                 # progress bars
+accelerate           # device_map="auto" support
+safetensors          # efficient checkpoint format
